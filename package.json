@@ -1,0 +1,17 @@
+{
+  "name": "backendformulaum",
+  "version": "1.0.0",
+  "description": "Projeto de uma API que entrega os dados da competição de fórmula 1 do ano de 2023",
+  "license": "ISC",
+  "author": "Pablo Gabriel",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --watch .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "joi": "^18.0.2"
+  }
+}
